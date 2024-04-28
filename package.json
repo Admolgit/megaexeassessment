@@ -4,7 +4,7 @@
   "description": "Ademola Sodiq",
   "main": "./build/server.js",
   "scripts": {
-    "start": "nodemon ./build/server.js",
+    "start": "node init && nodemon ./build/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "khushi patel",
@@ -25,6 +25,7 @@
     "jest": "^29.5.0",
     "jsonwebtoken": "^9.0.0",
     "mongoose": "^6.3.4",
+    "node-fetch": "^3.3.2",
     "winston": "^3.13.0"
   }
 }
